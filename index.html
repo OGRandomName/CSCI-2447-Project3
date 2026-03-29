@@ -1,0 +1,52 @@
+<!-- 
+    Name: Kenneth M. Cherry
+    Date: <03/28/2026>
+    Class: CSCI2447, Javascript Fundamentals
+    Project 3
+-->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Beat Drop Tappers</title>
+
+    <link rel="icon" type="image/png" href="Assets/favicon.png">
+
+    <!-- CSS Styles -->
+    <link href="game.css" rel="stylesheet" />
+    <meta charset="utf-8">
+  </head>
+
+  <body>
+    <div id="wrapper">   
+      <div id="content">
+        <div id="leftside" class="col1">
+
+          <h1>Beat Drop Tappers</h1>
+
+          <!-- Welcome message inserted by script.js -->
+          <div id="welcomeMessage"></div>
+
+          <p id="directions">
+            Tap the glowing music notes as they appear to earn points. Stay sharp — the beat never stops.
+          </p>
+
+          <p><span id="score">0 pts</span></p>
+          <div id="timer" class="timerText">30 seconds left</div>
+
+          <button type="button" id="start_button">Start!</button>        
+
+        </div>
+
+		
+        <!-- Game space for notes -->
+        <div id="gamespace"></div>
+
+      </div><!-- ends content div -->
+    </div><!-- ends wrapper -->
+
+    <!-- JavaScript -->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
